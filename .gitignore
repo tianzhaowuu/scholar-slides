@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# 生成物：每次 build / check / render 都会重新生成
+*_render/
+*.layout.json
+*.check.json
+examples/*/*.pptx
+examples/*/figures/
+
+# 示例照片和占位 logo 由脚本下载或生成，不放进仓库
+examples/*/assets/

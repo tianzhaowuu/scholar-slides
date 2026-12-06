@@ -1,0 +1,11 @@
+{
+ "_说明": "示例用的照片，全部来自 Wikimedia Commons 的自由许可文件。照片不放进仓库，运行 fetch_assets.py 下载到 assets/photos/，许可和作者写进 assets/credits.json。",
+ "cover": {"title": "File:Power lines during Blue Hour LR.jpg", "use": "封面"},
+ "part1": {"title": "File:Apollo converter station under construction 01.jpg", "use": "第 1 章：电容器组"},
+ "part2": {"title": "File:Distribution substation switchgear.jpg", "use": "第 2 章：变电站"},
+ "part3": {"title": "File:Portrait of Sir Isaac Newton, 1689.jpg", "use": "第 3 章：牛顿像（左文右图）"},
+ "closing": {"title": "File:Ratcliffe-on-Soar Power Station on a Cold Night.jpg", "use": "结尾页"},
+ "motor": {"title": "File:Silniki by Zureks.jpg", "use": "例题侧栏：感应电机"},
+ "gen_hall": {"title": "File:Inside the power station at the Kajaki Dam in 2012.jpg", "use": "母线类型侧栏：发电机厂房"},
+ "switchyard": {"title": "File:Switchyard of electric substation 750kV.png", "use": "母线类型侧栏：开关场"}
+}
