@@ -84,6 +84,8 @@ Just ask, for example "Turn this paper into a 15-minute group-meeting talk using
 | Neither | ✓ | skipped; `check.py` still runs | — |
 | WPS (macOS) | — | open in WPS and export PDF for a manual comparison | tested: equations display; matrix brackets do not stretch |
 
+Building decks and `check.py` are tested by CI on macOS, Windows and Linux (Python 3.9 to 3.15). Rendering has been tried only on macOS with PowerPoint.
+
 ## Examples
 
 ```bash

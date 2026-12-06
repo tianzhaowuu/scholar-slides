@@ -108,6 +108,8 @@ Claude 会按这个流程走，中间停 4 次等你确认：
 | 什么都没有 | ✓ | 跳过渲染，`check.py` 照常检查 | — |
 | WPS（Mac） | — | 用 WPS 打开、导出 PDF 人工对比 | 已实测：公式正常显示，矩阵括号不会拉长 |
 
+生成 .pptx 和 `check.py` 由 CI 在 macOS、Windows、Linux 上测试（Python 3.9 到 3.15）；渲染只在 macOS + PowerPoint 上实测过。
+
 字宽估算优先用 Office 自带的字体文件（微软雅黑、Arial、Calibri、Cambria）。没装 Office 时用字宽相同的开源字体顶替（Liberation Sans / Serif、Carlito、Caladea，装了 LibreOffice 一般就有）；都没有时用近似值，偏保守，保存时会说明。
 
 ## 示例
